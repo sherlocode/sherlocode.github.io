@@ -22,6 +22,8 @@ In generale Dataverse mette a disposizione le seguenti funzionalià:
 - **Integration** - Si possono collegare nativamente diversi servizi e applicazioni (Microsoft 365, Azure, Dynamics 365 e anche servizi di terze parti). I dati vengono sincronizzati, trasformati e condivisi fra i sistemi con uno sforzo minimo
 - **Business logic** - Si possono definire logiche di validazione del dato direttamente in Dataverse permettendo di applicarle sempre senza distinzioni da chi o quale applicativo sta scrivendo il dato.
 
+### Confronto con i database tradizionali
+
 
 
 &nbsp;
